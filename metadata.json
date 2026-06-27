@@ -1,0 +1,6 @@
+{
+  "name": "LinkChat AI",
+  "description": "A modern offline/online hybrid messaging application with advanced AI features, calling simulation, and local database storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
